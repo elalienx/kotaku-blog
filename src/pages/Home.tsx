@@ -13,6 +13,7 @@ export default function Home() {
         <span>The games, the culture, the good stuff</span>
       </div>
 
+      {/* Intro */}
       <header className="intro-row">
         <div>
           <p className="eyebrow">A blog about games &amp; the people who love them</p>
