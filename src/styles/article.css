@@ -9,34 +9,34 @@
 }
 .article-kicker {
   display: flex;
-  gap: 13px;
   align-items: center;
+  gap: 13px;
   margin-top: 45px;
-  font: 9px var(--mono);
   color: #777066;
+  font: 9px var(--mono);
   letter-spacing: 0.08em;
 }
 .article-shell > h1 {
+  max-width: 720px;
+  margin: 18px 0 14px;
   font: 700 clamp(42px, 7vw, 72px)/0.98 var(--display);
   letter-spacing: -0.075em;
-  margin: 18px 0 14px;
-  max-width: 720px;
 }
 .article-deck {
+  max-width: 620px;
+  color: #68615a;
   font-size: 17px;
   line-height: 1.5;
-  color: #68615a;
-  max-width: 620px;
 }
 .article-byline {
-  border-top: 1px solid var(--line);
   margin-top: 24px;
   padding-top: 17px;
+  border-top: 1px solid var(--line);
 }
 .share-label {
   margin-left: auto;
-  font: 9px var(--mono);
   color: var(--pink);
+  font: 9px var(--mono);
   letter-spacing: 0.05em;
 }
 .article-hero {
@@ -48,10 +48,10 @@
   object-fit: cover;
 }
 .article-hero figcaption {
-  font: 9px var(--mono);
-  color: #777066;
   padding: 9px 0;
   border-bottom: 1px solid var(--line);
+  color: #777066;
+  font: 9px var(--mono);
 }
 .article-hero figcaption span {
   float: right;
@@ -59,48 +59,47 @@
 .article-body {
   max-width: 620px;
   margin: 34px auto 0;
-  font:
-    16px/1.8 "DM Sans",
-    sans-serif;
   color: #38332f;
+  font: 16px/1.8 "DM Sans",
+    sans-serif;
 }
 .article-body p {
   margin: 0 0 20px;
 }
 .article-body > p:first-child:first-letter {
   float: left;
-  font: 700 61px/0.85 var(--display);
-  color: var(--pink);
   padding: 7px 8px 0 0;
+  color: var(--pink);
+  font: 700 61px/0.85 var(--display);
 }
 .article-body h2 {
+  margin: 31px 0 10px;
   font: 700 28px var(--display);
   letter-spacing: -0.04em;
-  margin: 31px 0 10px;
 }
 .article-body blockquote {
   margin: 27px 0;
   padding: 4px 0 4px 19px;
   border-left: 4px solid var(--pink);
-  font: 600 19px/1.45 var(--display);
   color: #4b4039;
+  font: 600 19px/1.45 var(--display);
 }
 .article-end {
-  text-align: center;
+  margin: 30px;
   color: var(--pink);
   font-size: 27px;
-  margin: 30px;
+  text-align: center;
 }
 .next-story {
   display: block;
-  text-align: center;
   padding: 17px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   font: 10px var(--mono);
+  text-align: center;
   letter-spacing: 0.08em;
 }
 .next-story span {
-  color: var(--pink);
   margin-left: 7px;
+  color: var(--pink);
 }

@@ -1,6 +1,9 @@
-import Footer from "../components/Footer";
+// Node modules
 import ReactMarkdown from "react-markdown";
+
+// Project files
 import type { Story } from "../data/stories";
+import Footer from "../components/Footer";
 
 const postBodies = import.meta.glob("../posts/*.md", {
   query: "?raw",
