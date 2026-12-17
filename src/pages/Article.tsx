@@ -38,7 +38,17 @@ export default function Article({ story }: { story: Story }) {
           <img src={story.image} alt={story.imageAlt} />
           <figcaption>
             Somewhere between the loading screen and the credits, something clicked.{" "}
-            <span>Photo: Kotaku staff</span>
+            <span>
+              {story.slug === "nintendo-duo" ? (
+                <a href={story.image}>Image via Wired</a>
+              ) : story.slug === "remembering-the-snes-pro" ? (
+                <a href="https://commons.wikimedia.org/wiki/File:Nintendo-Super-NES-Console-FL.jpg">
+                  Photo by Evan-Amos / Wikimedia Commons (public domain)
+                </a>
+              ) : (
+                "Photo: Kotaku staff"
+              )}
+            </span>
           </figcaption>
         </figure>
       </header>

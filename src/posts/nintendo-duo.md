@@ -1,4 +1,4 @@
-# Nintendo Duo Is Bringing Back the DS, Reviving Cancelled Games, and Somehow Getting Final Fantasy VI
+# Nintendo Duo Revives the DS and Brings Back Final Fantasy VI
 
 Nintendo's new dual-screen handheld costs $159.99, promises a second life for the DS library, and has attracted some surprisingly ambitious software projects. Including one very unexpected Final Fantasy announcement.
 

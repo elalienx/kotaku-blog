@@ -1,26 +1,38 @@
 export type Story = {
-  slug: string;
   category: string;
-  title: string;
-  excerpt: string;
   date: string;
-  readTime: string;
+  excerpt: string;
   image: string;
   imageAlt: string;
+  readTime: string;
+  slug: string;
+  title: string;
 };
 
 const stories: Story[] = [
   {
-    slug: "the-next-big-thing",
+    slug: "nintendo-duo",
     category: "Games",
-    title: "The next big thing is probably hiding in your backlog",
+    title: "Nintendo Duo Revives the DS and Brings Back Final Fantasy VI",
     excerpt:
-      "A tiny, strange, deeply personal game is making the case for playing what you already own.",
-    date: "May 14, 2016",
-    readTime: "6 min read",
+      "Nintendo's new dual-screen handheld costs $159.99, promises a second life for the DS library, and has attracted some surprisingly ambitious software projects. Including one very unexpected Final Fantasy announcement.",
+    date: "December 17, 2026",
+    readTime: "8 min read",
     image:
-      "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1500&q=85",
-    imageAlt: "A colorful arcade cabinet glowing in a dark room",
+      "https://media.wired.com/photos/59eab1c1ce22fd0cca3c532a/master/w_2240,c_limit/pr_nintendo_dsi_f.jpg",
+    imageAlt: "Nintendo DSi handheld",
+  },
+  {
+    slug: "remembering-the-snes-pro",
+    category: "Games",
+    title: "The Super Nintendo Pro Was Nintendo's Weirdest, Smartest Console",
+    excerpt:
+      "Twenty years ago, Nintendo released a more powerful Super Nintendo that played all your old games. It had widescreen graphics, better effects, and absolutely no business being as important as it became.",
+    date: "November 21, 2013",
+    readTime: "7 min read",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Nintendo-Super-NES-Console-FL.jpg/1280px-Nintendo-Super-NES-Console-FL.jpg",
+    imageAlt: "A Super Nintendo console photographed on a white background",
   },
   {
     slug: "weekend-side-quests",
@@ -32,17 +44,6 @@ const stories: Story[] = [
     image:
       "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Retro game controller on a desk",
-  },
-  {
-    slug: "after-the-credits",
-    category: "Movies",
-    title: "After the credits, stay for the conversation",
-    excerpt: "The best part of movie night might be the group chat afterward.",
-    date: "May 12, 2016",
-    readTime: "5 min read",
-    image:
-      "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=85",
-    imageAlt: "Rows of red cinema seats in a theater",
   },
 ];
 
