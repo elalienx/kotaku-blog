@@ -47,4 +47,3 @@ const stories: Story[] = [
 ];
 
 export default stories;
-

@@ -5,7 +5,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <a className="wordmark" href="/" aria-label="Kotaku home">
-        KOTAKU
+        Kotaku
       </a>
       <nav aria-label="Main navigation">
         {links.map((link) => (

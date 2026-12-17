@@ -1,5 +1,6 @@
 // Project files
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import stories from "./data/stories";
 import Article from "./pages/Article";
 import Home from "./pages/Home";
@@ -14,6 +15,7 @@ export default function App() {
     <div className="site">
       <Header />
       {story ? <Article story={story} /> : <Home />}
+      <Footer />
     </div>
   );
 }
